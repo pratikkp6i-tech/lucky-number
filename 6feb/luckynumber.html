@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // ROLL A DICE - Numbers (1 to 6)
+
+        // Lucky no
+        let luckyNumber = Math.floor(Math.random() * 6) + 1 
+
+        while(true){
+            // condition is always true 
+            guess = prompt("Enter your no. from 1 to 6")
+            if(guess == luckyNumber){
+                console.log("Congratulations! You guessed the lucky number")
+                break
+            } else {
+                console.log("Try again!")
+            }
+        }
+    </script>
+</body>
+</html>
